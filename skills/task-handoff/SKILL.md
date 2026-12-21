@@ -8,12 +8,10 @@ description_en: Distill a session's task knowledge into a structured handoff doc
 examples_zh:
 - "整理一下交接文档，我要开新会话了"
 - "继续上次那个任务，我没上下文了"
-- "这个方案还没定，先写个草稿"
 - "做交接，今天提交了新版本并通过了测试"
 examples_en:
 - "Write a handoff doc, I'm starting a new session"
 - "Continue the last task, I have no context"
-- "The plan isn't final yet, just write a draft"
 - "Do a handoff, we shipped a new version today"
 version: 1.0.0
 author: 非晚
