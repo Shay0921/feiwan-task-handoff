@@ -16,7 +16,7 @@ updated: YYYY-MM-DD
 # 交接文档 · <任务简称>
 
 > 接手 Agent 只读顺序：L0 接手须知 → L1 项目地图 → L2 进度看板 → L3 状态账本；L4 流水按需回溯，L5 附录按需查。
-> 本文件由 `task-handoff` 技能生成/更新。填写规则见技能 `references/rules.md`。
+> 本文件由 `feiwan-task-handoff` 技能生成/更新。填写规则见技能 `references/rules.md`。
 > **全文红线见 `references/rules.md` §2 容量表**（数值以 `scripts/lint_handoff.py` 顶部常量为准，本模板不复制数字）：超了按 `rules.md` §8 归并重写表压一次。方案还没定的时候别用本模板，用 `draft-*.md`（见 rules §11）。
 
 ---

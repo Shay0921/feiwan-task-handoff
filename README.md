@@ -1,4 +1,4 @@
-# task-handoff 📋 跨会话任务交接文档生成器
+# feiwan-task-handoff 📋 跨会话任务交接文档生成器
 
 > 把一次会话里的任务认知，沉淀成一份可被任何后续 Agent 快速接手的交接文档。
 > 新会话零上下文恢复：现在什么状态、项目长什么样、事情做到哪、信哪些结论、怎么走到这里、证据在哪——六个问题一次答清。
@@ -35,25 +35,25 @@
 
 ### 方式一：WorkBuddy 客户端
 
-1. 下载本仓库，或克隆：`git clone https://github.com/<你的用户名>/task-handoff.git`
-2. 将 `skills/task-handoff/` 整个文件夹放入 WorkBuddy 技能目录（或在技能市场选择【添加技能】→【上传技能】导入该文件夹的 zip 包）。
-   > 打包 zip 时注意：压缩包内顶层必须是 `SKILL.md`（即压缩 `skills/task-handoff/` 里面的内容），否则开放平台解析会失败。
+1. 下载本仓库，或克隆：`git clone https://github.com/<你的用户名>/feiwan-task-handoff.git`
+2. 将 `skills/feiwan-task-handoff/` 整个文件夹放入 WorkBuddy 技能目录（或在技能市场选择【添加技能】→【上传技能】导入该文件夹的 zip 包）。
+   > 打包 zip 时注意：压缩包内顶层必须是 `SKILL.md`（即压缩 `skills/feiwan-task-handoff/` 里面的内容），否则开放平台解析会失败。
 3. 重启会话，说「做交接」/「继续上次那个任务」即可触发。
 
 ### 方式二：其他支持 SKILL.md 的 Agent 平台
 
-任何遵循 [SKILL.md](https://agentskills.io) 规范的 Agent（Claude Code、其他 Agent 客户端等）都可以直接把 `skills/task-handoff/` 作为技能目录装载。
+任何遵循 [SKILL.md](https://agentskills.io) 规范的 Agent（Claude Code、其他 Agent 客户端等）都可以直接把 `skills/feiwan-task-handoff/` 作为技能目录装载。
 
 ---
 
 ## 🗂️ 目录结构
 
 ```
-task-handoff/                    ← 仓库根
+feiwan-task-handoff/                    ← 仓库根
 ├── README.md
 ├── LICENSE                      ← AGPL-3.0（仓库级，GitHub 徽章识别这份）
 └── skills/
-    └── task-handoff/            ← skill 本体（安装/上传开放平台就打这层的 zip）
+    └── feiwan-task-handoff/            ← skill 本体（安装/上传开放平台就打这层的 zip）
         ├── SKILL.md             ★ 技能定义
         ├── LICENSE              ← AGPL-3.0（随包分发，装到哪跟到哪）
         ├── references/
@@ -73,7 +73,7 @@ task-handoff/                    ← 仓库根
 ## 🧪 自测
 
 ```bash
-python3 skills/task-handoff/scripts/selftest.py
+python3 skills/feiwan-task-handoff/scripts/selftest.py
 ```
 
 ---

@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""task-handoff 技能自测：改规则后跑一遍，确认没把已修好的坑重新踩开。
+"""feiwan-task-handoff 技能自测：改规则后跑一遍，确认没把已修好的坑重新踩开。
 
 每个用例都是「一个曾经真实出过的问题」，不是凑数的断言。
 用法: python selftest.py [--keep]   （--keep 保留临时目录便于排查）
@@ -323,7 +323,7 @@ def run(root):
 
 
 def main():
-    ap = argparse.ArgumentParser(description="task-handoff 自测")
+    ap = argparse.ArgumentParser(description="feiwan-task-handoff 自测")
     ap.add_argument("--keep", action="store_true", help="保留临时目录")
     args = ap.parse_args()
 
