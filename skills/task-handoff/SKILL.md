@@ -1,8 +1,23 @@
 ---
 name: task-handoff
+display_name: 任务交接文档生成器
+display_name_en: Task Handoff
+description: 为跨会话的复杂任务维护结构化交接文档，有三种用法。一、方案还在反复推翻时（草稿模式）：只写轻量草稿 draft-*.md，不建交接文档，避免把讨论过程当结论存下来。二、新会话接手时（恢复模式）：用户说"继续上次/我没上下文了/新会话接手"或开工一个大任务前，扫描工作区已有交接文档并读取，零上下文恢复任务状态，只读不写。三、会话收尾或任务有实质进展时（沉淀模式）：用户说"做交接/写 handoff/整理交接文档"，或产生了新提交、验证结果、用户裁定、结论变化，生成或增量更新交接文档。技能按任务指纹去重——命中同一任务就更新、未命中才新建，防止重复建档；内置防臃肿、防方案打架规则和校验脚本（含自测）。不适用于一次性问答、简单小改、无状态沉淀价值的对话。
+description_zh: 把一次会话的任务认知沉淀成结构化交接文档，让任何 Agent 在新会话零上下文快速接手：现在什么状态、做到哪、信哪些结论、证据在哪，六个问题一次答清。支持草稿/恢复/沉淀三种模式，任务指纹自动去重，内置 lint 校验防臃肿。
+description_en: Distill a session's task knowledge into a structured handoff document so any agent can resume with zero context in a new session. Three modes (draft / recover / distill), task-fingerprint dedup to prevent duplicate docs, and a built-in lint script to keep documents lean.
+examples_zh:
+- "整理一下交接文档，我要开新会话了"
+- "继续上次那个任务，我没上下文了"
+- "这个方案还没定，先写个草稿"
+- "做交接，今天提交了新版本并通过了测试"
+examples_en:
+- "Write a handoff doc, I'm starting a new session"
+- "Continue the last task, I have no context"
+- "The plan isn't final yet, just write a draft"
+- "Do a handoff, we shipped a new version today"
+version: 1.0.0
 author: 非晚
 license: AGPL-3.0
-description: 为跨会话的复杂任务维护结构化交接文档，有三种用法。一、方案还在反复推翻时（草稿模式）：只写轻量草稿 draft-*.md，不建交接文档，避免把讨论过程当结论存下来。二、新会话接手时（恢复模式）：用户说"继续上次/我没上下文了/新会话接手"或开工一个大任务前，扫描工作区已有交接文档并读取，零上下文恢复任务状态，只读不写。三、会话收尾或任务有实质进展时（沉淀模式）：用户说"做交接/写 handoff/整理交接文档"，或产生了新提交、验证结果、用户裁定、结论变化，生成或增量更新交接文档。技能按任务指纹去重——命中同一任务就更新、未命中才新建，防止重复建档；内置防臃肿、防方案打架规则和校验脚本（含自测）。不适用于一次性问答、简单小改、无状态沉淀价值的对话。
 agent_created: true
 ---
 
